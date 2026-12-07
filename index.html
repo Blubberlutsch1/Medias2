@@ -63,6 +63,7 @@ a:hover{text-decoration:underline}
         <div style="display:flex;flex-wrap:wrap;gap:16px">
           <a href="#produkte" style="background:#F2B233;color:#0B1F36;font-weight:600;font-size:16px;padding:0 28px;height:52px;display:flex;align-items:center;border-radius:4px">Lösungen entdecken</a>
           <a href="#service" style="border:2px solid #9FC2EA;color:#FFFFFF;font-weight:600;font-size:16px;padding:0 28px;height:52px;display:flex;align-items:center;border-radius:4px;box-sizing:border-box">Service &amp; Ersatzteile</a>
+          <a id="qualified-chat-hero" data-qualified="chat" role="button" tabindex="0" style="border:2px solid #FFFFFF;color:#FFFFFF;font-weight:600;font-size:16px;padding:0 28px;height:52px;display:flex;align-items:center;border-radius:4px;box-sizing:border-box;cursor:pointer">Experten fragen</a>
         </div>
       </div>
       <!-- Image placeholder -->
@@ -241,7 +242,10 @@ a:hover{text-decoration:underline}
         <h2 style="margin:0 0 12px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.1">Sprechen Sie mit unseren Expertinnen und Experten.</h2>
         <p style="margin:0;font-size:18px;line-height:1.55;color:#DCE6F2">Wir beraten Sie zu Ihrer Linie, Ihrem Produkt und Ihren Zielen. [PLATZHALTERTEXT]</p>
       </div>
-      <a href="#anfrage" style="background:#F2B233;color:#0B1F36;font-weight:600;font-size:17px;padding:0 32px;height:56px;display:flex;align-items:center;border-radius:4px">Kontakt aufnehmen</a>
+      <div style="display:flex;flex-wrap:wrap;gap:16px">
+        <a href="#anfrage" style="background:#F2B233;color:#0B1F36;font-weight:600;font-size:17px;padding:0 32px;height:56px;display:flex;align-items:center;border-radius:4px">Kontakt aufnehmen</a>
+        <a id="qualified-chat-cta" data-qualified="chat" role="button" tabindex="0" style="border:2px solid #FFFFFF;color:#FFFFFF;font-weight:600;font-size:17px;padding:0 32px;height:56px;display:flex;align-items:center;border-radius:4px;box-sizing:border-box;cursor:pointer">Chat öffnen</a>
+      </div>
     </div>
   </section>
 
@@ -288,5 +292,9 @@ a:hover{text-decoration:underline}
 
 </div>
 
+
+<!-- Qualified -->
+<script>(function(w,q){w['QualifiedObject']=q;w[q]=w[q]||function(){(w[q].q=w[q].q||[]).push(arguments)};})(window,'qualified')</script>
+<script async src="https://js.qualified.com/qualified.js?token=ED5vfALhKZynK8HR"></script>
 </body>
 </html>
