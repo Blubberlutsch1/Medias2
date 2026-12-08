@@ -1,300 +1,42 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Krones Startseite – Mockup</title>
+  <meta charset="utf-8">
+  <title>Qualified Test</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: sans-serif; max-width: 640px; margin: 60px auto; padding: 0 20px; }
+    button { padding: 14px 22px; font-size: 16px; margin: 8px 8px 8px 0; cursor: pointer; }
+    #status { margin-top: 24px; padding: 12px; background: #f2f2f2; font-family: monospace; white-space: pre-wrap; }
+  </style>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-body{margin:0;font-family:'Inter',system-ui,sans-serif;color:#0B1F36;background:#FFFFFF}
-a{color:inherit;text-decoration:none}
-a:hover{text-decoration:underline}
-</style>
-
+  <!-- Qualified: Stub, damit qualified(...) schon vor dem Laden aufrufbar ist -->
+  <script>
+    (function (w, q) {
+      w['QualifiedObject'] = q;
+      w[q] = w[q] || function () { (w[q].q = w[q].q || []).push(arguments); };
+    })(window, 'qualified');
+  </script>
+  <script async src="https://js.qualified.com/qualified.js?token=ED5vfALhKZynK8HR"></script>
 </head>
 <body>
+  <h1>Qualified Test</h1>
+  <p>Einfache Seite ohne Kopie, ohne Cookie-Banner.</p>
 
-<div style="width:100%;font-family:'Inter',system-ui,sans-serif;color:#0B1F36;background:#FFFFFF">
+  <button id="btn-attr" data-qualified="chat" type="button">Button 1: data-qualified="chat"</button>
+  <button id="btn-js" type="button" onclick="qualified('open_chat')">Button 2: qualified('open_chat')</button>
 
-  <!-- Utility bar -->
-  <div style="background:#0B2545;color:#DCE6F2;font-size:13px">
-    <div style="max-width:1280px;margin:0 auto;padding:10px 32px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;box-sizing:border-box">
-      <span>Weltweit für Sie da – 100+ Standorte [ANZAHL PRÜFEN]</span>
-      <div style="display:flex;flex-wrap:wrap;gap:20px">
-        <a href="#kontakt">Kontakt</a>
-        <a href="#karriere">Karriere</a>
-        <a href="#presse">Presse</a>
-        <a href="#investor">Investor Relations</a>
-        <a href="#sprache">DE | EN</a>
-      </div>
-    </div>
-  </div>
+  <div id="status">Prüfe ...</div>
 
-  <!-- Main nav -->
-  <header style="background:#FFFFFF;border-bottom:1px solid #D6DEE8">
-    <div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;box-sizing:border-box">
-      <a href="#start" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:30px;letter-spacing:0.14em;color:#0B2545">KRONES</a>
-      <nav aria-label="Hauptnavigation" style="display:flex;flex-wrap:wrap;gap:8px 32px;font-size:16px;font-weight:500">
-        <a href="#produkte">Produkte &amp; Linien</a>
-        <a href="#branchen">Branchen</a>
-        <a href="#service">Service</a>
-        <a href="#digital">Digitalisierung</a>
-        <a href="#nachhaltigkeit">Nachhaltigkeit</a>
-        <a href="#unternehmen">Unternehmen</a>
-      </nav>
-      <div style="display:flex;gap:12px;align-items:center">
-        <button type="button" aria-label="Suche öffnen" style="width:44px;height:44px;border:1px solid #B9C6D6;background:#FFFFFF;border-radius:4px;display:flex;align-items:center;justify-content:center;cursor:pointer">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B2545" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-        </button>
-        <a href="#kontakt" style="background:#0B2545;color:#FFFFFF;font-weight:600;font-size:15px;padding:0 22px;height:44px;display:flex;align-items:center;border-radius:4px">Beratung anfragen</a>
-      </div>
-    </div>
-  </header>
-
-  <!-- Hero -->
-  <section id="start" style="background:#0B2545;color:#FFFFFF">
-    <div style="max-width:1280px;margin:0 auto;padding:88px 32px;display:flex;flex-wrap:wrap;gap:48px;align-items:center;box-sizing:border-box">
-      <div style="flex:1 1 480px;min-width:0">
-        <p style="margin:0 0 20px;font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#9FC2EA">Abfüll- und Verpackungstechnik</p>
-        <h1 style="margin:0 0 24px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:60px;line-height:1.05;letter-spacing:-0.01em">Komplette Linien für Getränke und Food.</h1>
-        <p style="margin:0 0 36px;font-size:20px;line-height:1.55;color:#DCE6F2;max-width:560px">Von der Prozesstechnik über Abfüllung und Verpackung bis zur Digitalisierung der gesamten Linie – aus einer Hand. [PLATZHALTERTEXT]</p>
-        <div style="display:flex;flex-wrap:wrap;gap:16px">
-          <a href="#produkte" style="background:#F2B233;color:#0B1F36;font-weight:600;font-size:16px;padding:0 28px;height:52px;display:flex;align-items:center;border-radius:4px">Lösungen entdecken</a>
-          <a href="#service" style="border:2px solid #9FC2EA;color:#FFFFFF;font-weight:600;font-size:16px;padding:0 28px;height:52px;display:flex;align-items:center;border-radius:4px;box-sizing:border-box">Service &amp; Ersatzteile</a>
-          <a id="qualified-chat-hero" data-qualified="chat" role="button" tabindex="0" style="border:2px solid #FFFFFF;color:#FFFFFF;font-weight:600;font-size:16px;padding:0 28px;height:52px;display:flex;align-items:center;border-radius:4px;box-sizing:border-box;cursor:pointer">Experten fragen</a>
-        </div>
-      </div>
-      <!-- Image placeholder -->
-      <div style="flex:1 1 420px;min-width:0">
-        <div style="background:#16365F;border:1px solid #2C5A91;border-radius:6px;aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px">
-          <svg width="220" height="120" viewBox="0 0 220 120" fill="none" stroke="#9FC2EA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Platzhalter: Flaschen auf Förderband">
-            <path d="M10 100h200"/>
-            <path d="M35 100V58l6-10V30h18v18l6 10v42z"/>
-            <path d="M95 100V58l6-10V30h18v18l6 10v42z"/>
-            <path d="M155 100V58l6-10V30h18v18l6 10v42z"/>
-          </svg>
-          <span style="font-size:14px;color:#BBD3EE;letter-spacing:0.04em">[BILD: Abfülllinie im Betrieb]</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Produktbereiche -->
-  <section id="produkte" style="background:#FFFFFF">
-    <div style="max-width:1280px;margin:0 auto;padding:96px 32px 80px;box-sizing:border-box">
-      <p style="margin:0 0 12px;font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#1F5FA8">Produkte &amp; Linien</p>
-      <h2 style="margin:0 0 16px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:42px;line-height:1.1;max-width:720px">Alles für Ihre Linie – Maschine für Maschine.</h2>
-      <p style="margin:0 0 48px;font-size:18px;line-height:1.55;color:#3E5068;max-width:640px">Wählen Sie einen Bereich, um passende Maschinen, Linien und Referenzen zu sehen. [PLATZHALTERTEXT]</p>
-
-      <div style="display:flex;flex-wrap:wrap;gap:24px">
-        <a href="#prozess" style="flex:1 1 280px;min-width:0;border:1px solid #D6DEE8;border-radius:6px;padding:28px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box;background:#F4F7FB">
-          <div style="width:56px;height:56px;border-radius:6px;background:#0B2545;display:flex;align-items:center;justify-content:center">
-            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg>
-          </div>
-          <h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:600">Prozesstechnik</h3>
-          <p style="margin:0;font-size:16px;line-height:1.55;color:#3E5068">Brauhaus, Getränke- und Flüssignahrungsproduktion. [BESCHREIBUNG]</p>
-          <span style="margin-top:auto;font-weight:600;color:#1F5FA8">Mehr erfahren →</span>
-        </a>
-        <a href="#abfuellung" style="flex:1 1 280px;min-width:0;border:1px solid #D6DEE8;border-radius:6px;padding:28px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box;background:#F4F7FB">
-          <div style="width:56px;height:56px;border-radius:6px;background:#0B2545;display:flex;align-items:center;justify-content:center">
-            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2h4v4l2 3v12a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V9l2-3z"/><path d="M8 13h8"/></svg>
-          </div>
-          <h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:600">Abfüll- und Verpackungstechnik</h3>
-          <p style="margin:0;font-size:16px;line-height:1.55;color:#3E5068">Reinigen, Füllen, Verschließen, Etikettieren, Verpacken. [BESCHREIBUNG]</p>
-          <span style="margin-top:auto;font-weight:600;color:#1F5FA8">Mehr erfahren →</span>
-        </a>
-        <a href="#intralogistik" style="flex:1 1 280px;min-width:0;border:1px solid #D6DEE8;border-radius:6px;padding:28px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box;background:#F4F7FB">
-          <div style="width:56px;height:56px;border-radius:6px;background:#0B2545;display:flex;align-items:center;justify-content:center">
-            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>
-          </div>
-          <h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:600">Intralogistik &amp; Palettierung</h3>
-          <p style="margin:0;font-size:16px;line-height:1.55;color:#3E5068">Lager, Kommissionierung und Palettenhandling. [BESCHREIBUNG]</p>
-          <span style="margin-top:auto;font-weight:600;color:#1F5FA8">Mehr erfahren →</span>
-        </a>
-        <a href="#digital" style="flex:1 1 280px;min-width:0;border:1px solid #D6DEE8;border-radius:6px;padding:28px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box;background:#F4F7FB">
-          <div style="width:56px;height:56px;border-radius:6px;background:#0B2545;display:flex;align-items:center;justify-content:center">
-            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/><path d="M7 12l3-3 3 2 4-4"/></svg>
-          </div>
-          <h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:600">Digitalisierung &amp; Linienmanagement</h3>
-          <p style="margin:0;font-size:16px;line-height:1.55;color:#3E5068">Daten, Analyse und Steuerung der gesamten Linie. [BESCHREIBUNG]</p>
-          <span style="margin-top:auto;font-weight:600;color:#1F5FA8">Mehr erfahren →</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Branchen -->
-  <section id="branchen" style="background:#F4F7FB">
-    <div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-wrap:wrap;gap:48px;align-items:center;box-sizing:border-box">
-      <div style="flex:1 1 380px;min-width:0">
-        <p style="margin:0 0 12px;font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#1F5FA8">Branchen</p>
-        <h2 style="margin:0 0 20px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:38px;line-height:1.1">Für jedes Produkt die passende Linie.</h2>
-        <p style="margin:0;font-size:18px;line-height:1.55;color:#3E5068">Bier, Softdrinks, Wasser, Wein &amp; Sekt, Spirituosen, Milch, Saft, Food und Home &amp; Personal Care. [PLATZHALTERTEXT]</p>
-      </div>
-      <div style="flex:1 1 520px;min-width:0;display:flex;flex-wrap:wrap;gap:12px">
-        <a href="#bier" style="padding:0 22px;height:48px;display:flex;align-items:center;background:#FFFFFF;border:1px solid #B9C6D6;border-radius:24px;font-weight:500">Bier</a>
-        <a href="#softdrinks" style="padding:0 22px;height:48px;display:flex;align-items:center;background:#FFFFFF;border:1px solid #B9C6D6;border-radius:24px;font-weight:500">Softdrinks</a>
-        <a href="#wasser" style="padding:0 22px;height:48px;display:flex;align-items:center;background:#FFFFFF;border:1px solid #B9C6D6;border-radius:24px;font-weight:500">Wasser</a>
-        <a href="#wein" style="padding:0 22px;height:48px;display:flex;align-items:center;background:#FFFFFF;border:1px solid #B9C6D6;border-radius:24px;font-weight:500">Wein &amp; Sekt</a>
-        <a href="#spirituosen" style="padding:0 22px;height:48px;display:flex;align-items:center;background:#FFFFFF;border:1px solid #B9C6D6;border-radius:24px;font-weight:500">Spirituosen</a>
-        <a href="#milch" style="padding:0 22px;height:48px;display:flex;align-items:center;background:#FFFFFF;border:1px solid #B9C6D6;border-radius:24px;font-weight:500">Milch &amp; Molkerei</a>
-        <a href="#saft" style="padding:0 22px;height:48px;display:flex;align-items:center;background:#FFFFFF;border:1px solid #B9C6D6;border-radius:24px;font-weight:500">Saft</a>
-        <a href="#food" style="padding:0 22px;height:48px;display:flex;align-items:center;background:#FFFFFF;border:1px solid #B9C6D6;border-radius:24px;font-weight:500">Food</a>
-        <a href="#care" style="padding:0 22px;height:48px;display:flex;align-items:center;background:#FFFFFF;border:1px solid #B9C6D6;border-radius:24px;font-weight:500">Home &amp; Personal Care</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Kennzahlen -->
-  <section style="background:#0B2545;color:#FFFFFF">
-    <div style="max-width:1280px;margin:0 auto;padding:72px 32px;display:flex;flex-wrap:wrap;gap:40px;box-sizing:border-box">
-      <div style="flex:1 1 200px;min-width:0">
-        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:56px;line-height:1;color:#9FC2EA">[ZAHL]</div>
-        <p style="margin:12px 0 0;font-size:16px;color:#DCE6F2">Gründungsjahr und Tradition [FAKT EINTRAGEN]</p>
-      </div>
-      <div style="flex:1 1 200px;min-width:0">
-        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:56px;line-height:1;color:#9FC2EA">[ZAHL]</div>
-        <p style="margin:12px 0 0;font-size:16px;color:#DCE6F2">Mitarbeitende weltweit [FAKT EINTRAGEN]</p>
-      </div>
-      <div style="flex:1 1 200px;min-width:0">
-        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:56px;line-height:1;color:#9FC2EA">[ZAHL]</div>
-        <p style="margin:12px 0 0;font-size:16px;color:#DCE6F2">Länder mit eigenen Standorten [FAKT EINTRAGEN]</p>
-      </div>
-      <div style="flex:1 1 200px;min-width:0">
-        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:56px;line-height:1;color:#9FC2EA">[ZAHL]</div>
-        <p style="margin:12px 0 0;font-size:16px;color:#DCE6F2">Installierte Linien und Maschinen [FAKT EINTRAGEN]</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Service + Digital -->
-  <section id="service" style="background:#FFFFFF">
-    <div style="max-width:1280px;margin:0 auto;padding:96px 32px;display:flex;flex-wrap:wrap;gap:32px;box-sizing:border-box">
-      <div style="flex:1 1 480px;min-width:0;background:#F4F7FB;border-radius:6px;padding:40px;display:flex;flex-direction:column;gap:16px;box-sizing:border-box">
-        <p style="margin:0;font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#1F5FA8">Service</p>
-        <h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;line-height:1.15">Ersatzteile, Wartung und Training.</h2>
-        <p style="margin:0;font-size:17px;line-height:1.55;color:#3E5068">Halten Sie Ihre Linie in Bestform – mit schnellem Zugriff auf Ersatzteile, Service-Verträge und Schulungen. [PLATZHALTERTEXT]</p>
-        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px">
-          <a href="#ersatzteile" style="background:#0B2545;color:#FFFFFF;font-weight:600;padding:0 22px;height:48px;display:flex;align-items:center;border-radius:4px">Ersatzteile finden</a>
-          <a href="#support" style="border:2px solid #0B2545;color:#0B2545;font-weight:600;padding:0 22px;height:48px;display:flex;align-items:center;border-radius:4px;box-sizing:border-box">Support kontaktieren</a>
-        </div>
-      </div>
-      <div id="digital" style="flex:1 1 480px;min-width:0;background:#EAF2FB;border-radius:6px;padding:40px;display:flex;flex-direction:column;gap:16px;box-sizing:border-box">
-        <p style="margin:0;font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#1F5FA8">Digitalisierung</p>
-        <h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;line-height:1.15">Daten, die Ihre Linie besser machen.</h2>
-        <p style="margin:0;font-size:17px;line-height:1.55;color:#3E5068">Überwachen Sie Effizienz, Stillstände und Qualität in Echtzeit und leiten Sie daraus konkrete Maßnahmen ab. [PLATZHALTERTEXT]</p>
-        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px">
-          <a href="#plattform" style="background:#0B2545;color:#FFFFFF;font-weight:600;padding:0 22px;height:48px;display:flex;align-items:center;border-radius:4px">Zur Plattform</a>
-          <a href="#demo" style="border:2px solid #0B2545;color:#0B2545;font-weight:600;padding:0 22px;height:48px;display:flex;align-items:center;border-radius:4px;box-sizing:border-box">Demo anfragen</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Nachhaltigkeit -->
-  <section id="nachhaltigkeit" style="background:#F4F7FB">
-    <div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-wrap:wrap;gap:48px;align-items:center;box-sizing:border-box">
-      <div style="flex:1 1 420px;min-width:0">
-        <div style="background:#D6E4F4;border-radius:6px;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;color:#2C4A70;font-size:14px;letter-spacing:0.04em">[BILD: Nachhaltigkeit / Ressourcenschonung]</div>
-      </div>
-      <div style="flex:1 1 420px;min-width:0">
-        <p style="margin:0 0 12px;font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#1F5FA8">Nachhaltigkeit</p>
-        <h2 style="margin:0 0 20px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:38px;line-height:1.1">Weniger Energie, weniger Wasser, weniger Abfall.</h2>
-        <p style="margin:0 0 28px;font-size:18px;line-height:1.55;color:#3E5068">Wie Anlagen und Services zu einer ressourcenschonenden Produktion beitragen. [PLATZHALTERTEXT]</p>
-        <a href="#nachhaltigkeit-mehr" style="display:inline-flex;align-items:center;height:48px;font-weight:600;color:#1F5FA8">Mehr zu unserem Ansatz →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- News -->
-  <section id="presse" style="background:#FFFFFF">
-    <div style="max-width:1280px;margin:0 auto;padding:96px 32px;box-sizing:border-box">
-      <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end;margin-bottom:40px">
-        <h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:38px;line-height:1.1">Aktuelles</h2>
-        <a href="#alle-news" style="font-weight:600;color:#1F5FA8">Alle Meldungen →</a>
-      </div>
-      <div style="display:flex;flex-wrap:wrap;gap:24px">
-        <article style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:14px">
-          <div style="background:#D6E4F4;border-radius:6px;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;color:#2C4A70;font-size:14px">[BILD]</div>
-          <span style="font-size:14px;color:#52647C">[DATUM] · Pressemitteilung</span>
-          <h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:22px;line-height:1.25;font-weight:600"><a href="#news-1">[Überschrift der Pressemeldung]</a></h3>
-        </article>
-        <article style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:14px">
-          <div style="background:#D6E4F4;border-radius:6px;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;color:#2C4A70;font-size:14px">[BILD]</div>
-          <span style="font-size:14px;color:#52647C">[DATUM] · Messe &amp; Events</span>
-          <h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:22px;line-height:1.25;font-weight:600"><a href="#news-2">[Überschrift zu einer Messe oder Veranstaltung]</a></h3>
-        </article>
-        <article style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:14px">
-          <div style="background:#D6E4F4;border-radius:6px;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;color:#2C4A70;font-size:14px">[BILD]</div>
-          <span style="font-size:14px;color:#52647C">[DATUM] · Kundenprojekt</span>
-          <h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:22px;line-height:1.25;font-weight:600"><a href="#news-3">[Überschrift zu einer Referenz]</a></h3>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section id="kontakt" style="background:#0B2545;color:#FFFFFF">
-    <div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between;box-sizing:border-box">
-      <div style="flex:1 1 480px;min-width:0">
-        <h2 style="margin:0 0 12px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.1">Sprechen Sie mit unseren Expertinnen und Experten.</h2>
-        <p style="margin:0;font-size:18px;line-height:1.55;color:#DCE6F2">Wir beraten Sie zu Ihrer Linie, Ihrem Produkt und Ihren Zielen. [PLATZHALTERTEXT]</p>
-      </div>
-      <div style="display:flex;flex-wrap:wrap;gap:16px">
-        <a href="#anfrage" style="background:#F2B233;color:#0B1F36;font-weight:600;font-size:17px;padding:0 32px;height:56px;display:flex;align-items:center;border-radius:4px">Kontakt aufnehmen</a>
-        <a id="qualified-chat-cta" data-qualified="chat" role="button" tabindex="0" style="border:2px solid #FFFFFF;color:#FFFFFF;font-weight:600;font-size:17px;padding:0 32px;height:56px;display:flex;align-items:center;border-radius:4px;box-sizing:border-box;cursor:pointer">Chat öffnen</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer style="background:#071A33;color:#C3D2E5">
-    <div style="max-width:1280px;margin:0 auto;padding:64px 32px 32px;box-sizing:border-box">
-      <div style="display:flex;flex-wrap:wrap;gap:40px;padding-bottom:40px;border-bottom:1px solid #20406B">
-        <div style="flex:1 1 260px;min-width:0">
-          <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;letter-spacing:0.14em;color:#FFFFFF;margin-bottom:16px">KRONES</div>
-          <p style="margin:0;font-size:15px;line-height:1.6">[ADRESSE DES UNTERNEHMENSSITZES]</p>
-        </div>
-        <div style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;gap:12px;font-size:15px">
-          <span style="color:#FFFFFF;font-weight:600">Lösungen</span>
-          <a href="#prozess">Prozesstechnik</a>
-          <a href="#abfuellung">Abfüllen &amp; Verpacken</a>
-          <a href="#intralogistik">Intralogistik</a>
-          <a href="#digital">Digitalisierung</a>
-        </div>
-        <div style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;gap:12px;font-size:15px">
-          <span style="color:#FFFFFF;font-weight:600">Service</span>
-          <a href="#ersatzteile">Ersatzteile</a>
-          <a href="#support">Support</a>
-          <a href="#training">Training</a>
-          <a href="#downloads">Downloads</a>
-        </div>
-        <div style="flex:1 1 160px;min-width:0;display:flex;flex-direction:column;gap:12px;font-size:15px">
-          <span style="color:#FFFFFF;font-weight:600">Unternehmen</span>
-          <a href="#unternehmen">Über uns</a>
-          <a href="#karriere">Karriere</a>
-          <a href="#investor">Investor Relations</a>
-          <a href="#presse">Presse</a>
-        </div>
-      </div>
-      <div style="display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;padding-top:24px;font-size:14px">
-        <span>Konzeptmockup – kein offizieller Auftritt der Krones AG. Texte und Zahlen sind Platzhalter.</span>
-        <div style="display:flex;flex-wrap:wrap;gap:20px">
-          <a href="#impressum">Impressum</a>
-          <a href="#datenschutz">Datenschutz</a>
-          <a href="#cookies">Cookie-Einstellungen</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-</div>
-
-
-<!-- Qualified -->
-<script>(function(w,q){w['QualifiedObject']=q;w[q]=w[q]||function(){(w[q].q=w[q].q||[]).push(arguments)};})(window,'qualified')</script>
-<script async src="https://js.qualified.com/qualified.js?token=ED5vfALhKZynK8HR"></script>
+  <script>
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        document.getElementById('status').textContent =
+          'Seite: ' + location.href + '\n' +
+          'typeof window.qualified: ' + typeof window.qualified + '\n' +
+          'Qualified-Script-Tag: ' + !!document.querySelector('script[src*="qualified.js"]');
+      }, 1500);
+    });
+  </script>
 </body>
 </html>
